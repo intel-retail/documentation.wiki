@@ -48,6 +48,11 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
 
 # 👋🏼 Loss Prevention
 
+- [feat: implement simulated sensor service](https://github.com/intel-retail/loss-prevention/issues/38)
+- [refactor: move from argparse variables to env variables for barcode scanner service](https://github.com/intel-retail/loss-prevention/issues/37)
+- [feat: upgrade docker python version to 3.13-slim](https://github.com/intel-retail/loss-prevention/issues/36)
+- [refactor: loss prevention services barcode scanner and weight scale to standardize naming](https://github.com/intel-retail/loss-prevention/issues/35)
+
 # 🛍️ Retail Use Cases
 - [continuous learning app failing after upgrading tensorflow](https://github.com/intel-retail/retail-use-cases/issues/69)
 - [fix security vulnerabilities detected by reviewdog](https://github.com/intel-retail/retail-use-cases/issues/68)
