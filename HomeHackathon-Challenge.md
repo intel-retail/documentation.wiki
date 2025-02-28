@@ -19,7 +19,7 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
 4. **Submit Your Work**  
    - Once everything is working, open a **Pull Request (PR)** from your fork. 
 
-5. **List of repositories available for the Hackathon**
+5. **List of available repositories for the Hackathon**
    - https://github.com/intel-retail/automated-self-checkout
    - https://github.com/intel-retail/performance-tools
    - https://github.com/intel-retail/documentation
