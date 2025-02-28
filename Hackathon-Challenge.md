@@ -9,7 +9,7 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
    - Comment on the issue to let others know you're working on it.   
 
 2. **Set Up Your Workspace**  
-   - **Fork the repository** to get your own copy.  
+   - **Fork the repository** to make your own copy. If working on a team, a shared fork and branch may be used.  
    - **Create a new branch** for your work.  
 
 3. **Stick to Best Practices**  
