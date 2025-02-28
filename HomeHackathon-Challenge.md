@@ -30,16 +30,30 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
 ---
 
 # 🛒 Automated Self-checkout
+- [Integrate & Consolidate the grafana dashboard for Issues #537 & #542](https://github.com/intel-retail/automated-self-checkout/issues/665)
+- [Performance issue with grafana dashboard for displaying pipeline performance metrics](https://github.com/intel-retail/automated-self-checkout/issues/664)
+- [bug: smoke tests yolov5-gpu.env file not found](https://github.com/intel-retail/automated-self-checkout/issues/660)
+
 
 # ⚒️ Performance tools
 
+- [Documentation link in README not pointing to the correct URL](https://github.com/intel-retail/performance-tools/issues/93)
+- [Update docker/Makefile to stop containers](https://github.com/intel-retail/performance-tools/issues/85)
+
 # 🖹 Documentation repo
+
+- [refactor: move documentation from individual services to a new section under Automated Self Checkout in doc repo](https://github.com/intel-retail/documentation/issues/51)
+- [bug: note does not render correctly](https://github.com/intel-retail/documentation/issues/50)
+- [Implement version control for documentation](https://github.com/intel-retail/documentation/issues/48)
 
 # 👋🏼 Loss Prevention
 
 # 🛍️ Retail Use Cases
+- [continuous learning app failing after upgrading tensorflow](https://github.com/intel-retail/retail-use-cases/issues/69)
+- [fix security vulnerabilities detected by reviewdog](https://github.com/intel-retail/retail-use-cases/issues/68)
 
 # ⚒️ Core services
+- [bug: fix reviewdog github action](https://github.com/intel-retail/core-services/issues/26)
 
 
 
