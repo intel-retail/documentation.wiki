@@ -27,3 +27,21 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
    - https://github.com/intel-retail/loss-prevention
    - https://github.com/intel-retail/core-services
 
+---
+
+# 🛒 Automated Self-checkout
+
+# ⚒️ Performance tools
+
+# 🖹 Documentation repo
+
+# 👋🏼 Loss Prevention
+
+# 🛍️ Retail Use Cases
+
+# ⚒️ Core services
+
+
+
+
+
