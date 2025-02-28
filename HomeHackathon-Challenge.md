@@ -1,6 +1,6 @@
 # 🚀 Hackathon Challenge  
 
-Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues grouped by difficulty. Pick one that matches your skills and dive in!  
+Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues grouped by each repo. Pick one that matches your skills and dive in!  
 
 ## 🔥 Getting Started  
 
