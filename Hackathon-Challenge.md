@@ -33,7 +33,7 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
 - [Integrate & Consolidate the grafana dashboard for Issues #537 & #542](https://github.com/intel-retail/automated-self-checkout/issues/665)
 - [Performance issue with grafana dashboard for displaying pipeline performance metrics](https://github.com/intel-retail/automated-self-checkout/issues/664)
 - [bug: smoke tests yolov5-gpu.env file not found](https://github.com/intel-retail/automated-self-checkout/issues/660)
-
+- [feat: create a new pipeline using YOLOv8](https://github.com/intel-retail/automated-self-checkout/issues/666)
 
 # ⚒️ Performance tools
 
