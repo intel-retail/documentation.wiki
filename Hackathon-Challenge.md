@@ -30,6 +30,7 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
 ---
 
 # 🛒 Automated Self-checkout
+- [bug: Errors when switching to DEVICE_ENV=res/all-gpu.env](https://github.com/intel-retail/automated-self-checkout/issues/669) 🟢 New
 - [Integrate & Consolidate the grafana dashboard for Issues #537 & #542](https://github.com/intel-retail/automated-self-checkout/issues/665)
 - [Performance issue with grafana dashboard for displaying pipeline performance metrics](https://github.com/intel-retail/automated-self-checkout/issues/664)
 - [bug: smoke tests yolov5-gpu.env file not found](https://github.com/intel-retail/automated-self-checkout/issues/660)
