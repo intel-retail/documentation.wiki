@@ -30,6 +30,7 @@ Welcome to our Hackathon! 🎉 Below is a curated selection of GitHub issues gro
 ---
 
 # 🛒 Automated Self-checkout
+- [batch-size hardcoded in pipelines](https://github.com/intel-retail/automated-self-checkout/issues/672)🟢 New
 - [Update Dockerfile to dlstreamer 2025.0.1-dev-ubuntu22](https://github.com/intel-retail/automated-self-checkout/issues/671) 🟢 New
 - [bug: Errors when switching to DEVICE_ENV=res/all-gpu.env](https://github.com/intel-retail/automated-self-checkout/issues/669) 🟢 New
 - [Integrate & Consolidate the grafana dashboard for Issues #537 & #542](https://github.com/intel-retail/automated-self-checkout/issues/665)
